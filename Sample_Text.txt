@@ -1,0 +1,29 @@
+SAMPLE DOCUMENT: DATA ENGINEERING AND NLP
+Document ID: DOC-001
+Language: English
+
+1. Introduction
+Data engineering involves collecting, processing and storing data for analysis and artificial intelligence applications.
+
+2. Document Processing
+Documents can contain headings, paragraphs, tables and lists. A good extraction pipeline preserves their order and meaning.
+
+3. Employee Records (fictional)
+Employee ID | Name | Department | Salary
+E001 | Amit Sharma | Engineering | 75000
+E002 | Neha Verma | Data Science | 85000
+E003 | Rahul Singh | IT | 62000
+E003 | Rahul Singh | IT | 62000
+E004 | Priya  Singh | Engineering |
+
+4. Data Quality
+This line is intentionally duplicated.
+This line is intentionally duplicated.
+   This sentence contains    extra spaces.
+Unicode examples: café, ₹75000, नमस्ते.
+
+5. Contact Details (synthetic)
+Email: employee@example.com
+
+6. Conclusion
+Clean and validated text can be used for tokenization, chunking, embedding generation and NLP model training.
